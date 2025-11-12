@@ -1,0 +1,143 @@
+/* Color variables */
+:root {
+    --olive-color: #636B2F;
+    --olive-color-2: #636B2F;
+}
+/********** common setting **********/
+h2 {
+    font-size: 2.8rem !important;
+    font-weight: 700;
+}
+
+img {
+    display: block;
+    max-width: 100%;
+}
+
+a,
+button {
+    cursor: pointer;
+}
+
+.jumbotron {
+    margin-bottom: 0 !important;
+}
+
+.atlas-cta {
+    border-radius: 22px !important;
+    padding: 12px 30px !important;
+    font-weight: 700;
+    transition: .3s ease-in-out !important;
+}
+
+.atlas-cta:hover {
+    text-decoration: none;
+    transform: translateY(-5px);
+}
+
+.atlas-cta-wide {
+    width: 100%;
+}
+
+.cta-green {
+    background: var(--olive-color);
+    color: var(--olive-color-2);
+}
+
+.cta-green:hover {
+    color: #ffffff;
+    background: #00e69c;
+}
+
+.cta-blue {
+    background: var(--olive-color-2);
+    color: #ffffff;
+}
+
+.cta-blue:hover {
+    color: #ffffff;
+    background: #121a2e;
+}
+
+.cta-ghost {
+    border: 2px solid var(--olive-color-2) !important;
+    color: var(--olive-color-2);
+}
+
+.cta-ghost:hover {
+    color: #ffffff;
+    background: #121a2e;
+}
+
+#banner {
+    background-size: cover;
+}
+
+/********** banner **********/
+#banner header {
+    overflow: hidden;
+}
+
+#banner header img {
+    max-width: 80px;
+}
+
+/********** specifications **********/
+#specifications {
+    color: var(--olive-color-2);
+}
+
+/********** feature (skew background) **********/
+.feature img {
+    width: 100%;
+    max-width: 480px;
+}
+
+#feature-first {
+    background: linear-gradient(168deg, #ffffff 55%, var(--olive-color) 0);
+    color: var(--olive-color-2);
+}
+
+#feature-last {
+    background: var(--olive-color);
+    color: #ffffff;
+}
+
+/********** price table **********/
+#price-table {
+    padding-top: 4rem !important;
+    padding-bottom: 4rem !important;
+    color: var(--olive-color-2);
+}
+
+#price-table__premium {
+    background: var(--olive-color-2);
+    color: #ffffff;
+}
+
+#price-table ul li {
+    padding: 5px 0;
+}
+
+/********** contact **********/
+#contact {
+    background-size: cover;
+    color: var(--olive-color-2);
+}
+#contact button:hover {
+    background-color: #ffffff;
+    color: var(--olive-color-2) !important;
+}
+#contact button a {
+    text-decoration: none;
+}
+#contact button:hover a {
+    color: var(--olive-color-2) !important;
+}
+
+/********** RWD **********/
+@media (max-width: 575px) {
+    #banner h1 {
+        font-size: 3.6rem;
+    }
+}
